@@ -1,0 +1,2 @@
+# Movie_Genre_Classifier
+NLP Project for automated movie genre classification with the help of Plot or summary of Movie.
